@@ -3,7 +3,7 @@
 
 I'm a Web Information Systems and Technologies graduate with internship experience as a data engineer. Interested in building data platforms and pipelines and solving data problems using software engineering principles.
 
-[LinkedIn](https://www.linkedin.com/in/xavier-kooijman-8a6ab7346/) · [Email: xavierkooijman@gmail.com](mailto:xavierkooijman@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/xavier-kooijman-8a6ab7346/) · [Email: xavierkooijmanwork@gmail.com](mailto:xavierkooijmanwork@gmail.com)
 
 ### Technologies
 
