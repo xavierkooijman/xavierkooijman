@@ -1,7 +1,7 @@
 
 # Data Engineer
 
-I'm a Web Information Systems and Technologies graduate with internship experience in data engineering. Interested in building data platforms and pipelines and solving data problems using software engineering principles.
+I'm a Web Information Systems and Technologies graduate with internship experience as a data engineer. Interested in building data platforms and pipelines and solving data problems using software engineering principles.
 
 [LinkedIn](https://www.linkedin.com/in/xavier-kooijman-8a6ab7346/) · [Email: xavierkooijman@gmail.com](mailto:xavierkooijman@gmail.com)
 
