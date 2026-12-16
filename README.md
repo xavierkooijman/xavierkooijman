@@ -1,16 +1,20 @@
-## Hi there 👋
 
-<!--
-**xavierkooijman/xavierkooijman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Data Engineer
 
-Here are some ideas to get you started:
+I'm a Web Information Systems and Technologies graduate with internship experience in data engineering. Interested in building data platforms and pipelines and solving data problems using software engineering principles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/xavier-kooijman-8a6ab7346/) · [Email: xavierkooijman@gmail.com](mailto:xavierkooijman@gmail.com)
+
+### Technologies
+
+The projects featured here use Python, SQL, Spark, dbt, Airflow, Iceberg, PostgreSQL, Docker, and GitHub Actions
+
+### Featured Projects
+
+**[E-commerce Data Platform](https://github.com/xavierkooijman/ecommerce-data-platform)**
+
+E-commerce data platform supporting operational reporting and analytics. Incremental ingestion with checkpoints, data validation and quarantining, a medallion architecture using dbt, PostgreSQL warehouse and Apache Airflow orchestration.
+
+**[NYC Taxi Lakehouse](https://github.com/xavierkooijman/nyc_taxi_lakehouse)**
+
+A Medallion Architecture lakehouse and ELT pipeline. Transforms ~3 million NYC Yellow Taxi dataset rows with Apache Spark through Bronze, Silver and Gold layers, using S3-compatible storage with Apache Iceberg table format and Apache Airflow for orchestration. Containerized with Docker Compose and reproducible locally.
